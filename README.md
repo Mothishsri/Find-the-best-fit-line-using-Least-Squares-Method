@@ -17,7 +17,6 @@ To implement univariate Linear Regression to fit a straight line using least squ
 6. Obtain the straight line equation Y=mX+b and plot the scatterplot.
 
 ## Program:
-
 import numpy as np
 import matplotlib.pyplot as plt
 x = np.array(eval(input()))
@@ -59,14 +58,7 @@ plt.scatter(x, y)
 plt.plot(x, y_predicted, color='red')
 plt.show()
 
-'''
-/*/*
-Program to implement univariate Linear Regression to fit a straight line using least squares.
-Developed by:mothish
-RegisterNumber: 212225040260
-*/
 
-```
 
 
 ## Output:
